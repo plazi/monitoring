@@ -426,17 +426,17 @@
     "url": "https://zenodo.org/communities/biosyslit/",
     "icon": "https://icons.duckduckgo.com/ip3/zenodo.org.ico",
     "slug": "biosyslit",
-    "status": "down",
+    "status": "up",
     "uptime": "99.78%",
-    "uptimeDay": "94.71%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.58%",
+    "uptimeDay": "94.45%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "99.57%",
     "uptimeYear": "99.28%",
-    "time": 5758,
-    "timeDay": 27727,
-    "timeWeek": 12185,
-    "timeMonth": 3614,
-    "timeYear": 6495,
+    "time": 5819,
+    "timeDay": 31832,
+    "timeWeek": 15464,
+    "timeMonth": 4525,
+    "timeYear": 6564,
     "dailyMinutesDown": {
       "2026-05-05": 67,
       "2026-05-06": 7,
@@ -477,7 +477,7 @@
       "2026-11-24": 50,
       "2026-11-25": 40,
       "2026-11-26": 18,
-      "2026-12-06": 77
+      "2026-12-06": 80
     }
   },
   {
@@ -532,7 +532,7 @@
     "timeMonth": 0,
     "timeYear": 2742,
     "dailyMinutesDown": {
-      "2026-12-06": 624,
+      "2026-12-06": 634,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -923,7 +923,7 @@
       "2026-02-25": 20,
       "2026-04-02": 75,
       "2026-04-01": 5,
-      "2026-12-06": 624,
+      "2026-12-06": 634,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
